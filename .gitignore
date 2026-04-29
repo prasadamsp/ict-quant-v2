@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Large MT5 data files — too big for GitHub (use fetch_mt5_data.py to regenerate)
+backtest/data/*.csv
+
+# Local secrets and MT5 connection
+.env
+connectors/mt5_credentials.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# aider
+.aider*
+.aider/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Keep results dir but not large outputs
+backtest/results/batch_*.json
